@@ -1,4 +1,4 @@
-# PlexPixel
+# PlexPixel (lso2)
 
 Fast native desktop apps for Windows and Mac. My background is web development, UI/UX design, and system admin.
 
