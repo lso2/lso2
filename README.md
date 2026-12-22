@@ -27,7 +27,7 @@ Everything below is free, with no ads.
     <td width="54%"><a href="https://github.com/lso2/MultiDesk"><img src="https://raw.githubusercontent.com/lso2/MultiDesk/HEAD/screens/multidesk-settings.jpg" alt="MultiDesk settings beside a live window preview" width="100%"></a></td>
   </tr>
   <tr>
-    <td valign="top">Windows grouped into named desktops, in a sidebar that docks to any screen edge.</td>
+    <td valign="top">Windows grouped into named desktops, in a sidebar that autohides and docks to any screen edge.</td>
     <td valign="top">Live window previews on hover, drag and drop between desktops, and auto-hide.</td>
   </tr>
 </table>
