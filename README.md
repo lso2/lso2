@@ -9,7 +9,7 @@ Everything below is free, with no ads.
 
 ## QuickPane
 
-[![QuickPane inside a File Explorer window, with pinned folder groups and tabs](https://raw.githubusercontent.com/lso2/QuickPane/HEAD/screens/quickpane-demo.jpg)](https://github.com/lso2/QuickPane)
+[![QuickPane inside a File Explorer window, with pinned folder groups and tabs](https://raw.githubusercontent.com/lso2/QuickPane/HEAD/screens/quickpane-demo-2.jpg)](https://github.com/lso2/QuickPane)
 
 **Group and pin our folders inside the File Explorer sidebar.** QuickPane adds nested favorites, recent folders, drives, network shares and WSL distros to Windows 10 and 11, including the Save dialogs.
 
