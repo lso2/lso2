@@ -27,8 +27,8 @@ Everything below is free, with no ads.
     <td width="54%"><a href="https://github.com/lso2/MultiDesk"><img src="https://raw.githubusercontent.com/lso2/MultiDesk/HEAD/screens/multidesk-settings.jpg" alt="MultiDesk settings beside a live window preview" width="100%"></a></td>
   </tr>
   <tr>
-    <td valign="top">Windows grouped into named desktops, in a sidebar that autohides and docks to any screen edge.</td>
-    <td valign="top">Live window previews on hover, drag and drop between desktops, and auto-hide.</td>
+    <td valign="top">Windows grouped into named desktops in a sidebar which autohides and docks to any screen edge.</td>
+    <td valign="top">Live window previews on hover, drag and drop icons quickly between desktops, and auto-hide.</td>
   </tr>
 </table>
 
@@ -44,8 +44,8 @@ Everything below is free, with no ads.
     <td width="50%"><a href="https://github.com/lso2/OpenFiles"><img src="https://raw.githubusercontent.com/lso2/OpenFiles/HEAD/screens/openfiles-quickpane.jpg" alt="OpenFiles showing a Projects folder with QuickPane groups" width="100%"></a></td>
   </tr>
   <tr>
-    <td valign="top">A Windows 10-style taskbar and start menu, built from scratch in Swift.</td>
-    <td valign="top">Windows 10-style File Explorer for macOS, with QuickPane built in.</td>
+    <td valign="top">A Windows 10 style taskbar and start menu based on Openshell, built from scratch in Swift.</td>
+    <td valign="top">Windows 10 style File Explorer for macOS with QuickPane. Better than Finder.</td>
   </tr>
 </table>
 
@@ -61,7 +61,7 @@ Everything below is free, with no ads.
     <td width="52%"><a href="https://github.com/lso2/add-to-tar-gz"><img src="https://raw.githubusercontent.com/lso2/add-to-tar-gz/HEAD/screens/main-menu.png" alt="AddToTarGz submenu in the File Explorer right-click menu" width="100%"></a></td>
   </tr>
   <tr>
-    <td valign="top">Encrypted, versioned backups to a server you own, by drag and drop or on a schedule.</td>
+    <td valign="top">Encrypted, versioned backups from your PC directly to your own server. Drag and drop and set up backup schedules.</td>
     <td valign="top">One-click <code>.tar.gz</code> creation and extraction from the right-click menu.</td>
   </tr>
 </table>
