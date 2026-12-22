@@ -15,24 +15,37 @@ Everything below is free, with no ads.
 
 [Download QuickPane](https://github.com/lso2/QuickPane/releases/latest) | [View the project](https://github.com/lso2/QuickPane)
 
-## Windows comforts on a Mac
+## Windows UI on a Mac
 
 | [OpenTaskbar](https://github.com/lso2/OpenTaskbar) | [OpenFiles](https://github.com/lso2/OpenFiles) |
 | :--- | :--- |
 | [![OpenTaskbar with its start menu open on a Mac desktop](https://raw.githubusercontent.com/lso2/OpenTaskbar/HEAD/screens/opentaskbar-start-menu.png)](https://github.com/lso2/OpenTaskbar) | [![OpenFiles showing a Projects folder with QuickPane groups](https://raw.githubusercontent.com/lso2/OpenFiles/HEAD/screens/openfiles-quickpane.jpg)](https://github.com/lso2/OpenFiles) |
 | A Windows 10-style taskbar and start menu, built from scratch in Swift. | Windows 10-style File Explorer for macOS, with QuickPane built in. |
 
-## Windows tools
+## Virtual desktops on Windows
 
-| App | Purpose |
+| [MultiDesk](https://github.com/lso2/MultiDesk) | [MultiDesk settings](https://github.com/lso2/MultiDesk) |
 | :--- | :--- |
-| [MultiDesk](https://github.com/lso2/MultiDesk) | Virtual desktops in an auto-hiding sidebar, with live window previews and drag and drop |
-| [DarkTaskMgr](https://github.com/lso2/DarkTaskMgr) | The dark Task Manager Windows 10 never shipped |
-| [ThrottleView](https://github.com/lso2/ThrottleView) | A tray monitor for CPU throttling, its causes and its history |
-| [ResticDrop](https://github.com/lso2/ResticDrop) | Encrypted, versioned backups to a server you own, by drag and drop or on a schedule |
-| [AddToTarGz](https://github.com/lso2/add-to-tar-gz) | One-click `.tar.gz` creation and extraction from the right-click menu |
+| [![MultiDesk sidebar with app icons grouped into named desktops](https://raw.githubusercontent.com/lso2/MultiDesk/HEAD/screens/multidesk-dock.jpg)](https://github.com/lso2/MultiDesk) | [![MultiDesk settings beside a live window preview](https://raw.githubusercontent.com/lso2/MultiDesk/HEAD/screens/multidesk-settings.jpg)](https://github.com/lso2/MultiDesk) |
+| Windows grouped into named desktops, in a sidebar that docks to any screen edge. | Live window previews on hover, drag and drop between desktops, and auto-hide. |
+
+## System monitoring on Windows
+
+| [DarkTaskMgr](https://github.com/lso2/DarkTaskMgr) | [ThrottleView](https://github.com/lso2/ThrottleView) |
+| :--- | :--- |
+| [![DarkTaskMgr Processes tab in its dark theme](https://raw.githubusercontent.com/lso2/DarkTaskMgr/HEAD/screens/darktaskmgr%20screen%201.jpg)](https://github.com/lso2/DarkTaskMgr) | [![ThrottleView gauges, metric cards and 90-second graph](https://raw.githubusercontent.com/lso2/ThrottleView/HEAD/screens/throttleview-home.png)](https://github.com/lso2/ThrottleView) |
+| The dark Task Manager Windows 10 never shipped, with all 7 tabs. | A tray monitor for CPU throttling, its causes and its history. |
+
+## Backups and archives on Windows
+
+| [ResticDrop](https://github.com/lso2/ResticDrop) | [AddToTarGz](https://github.com/lso2/add-to-tar-gz) |
+| :--- | :--- |
+| [![ResticDrop browsing the folders inside a backup](https://raw.githubusercontent.com/lso2/ResticDrop/HEAD/screens/resticdrop-files.png)](https://github.com/lso2/ResticDrop) | [![AddToTarGz submenu in the File Explorer right-click menu](https://raw.githubusercontent.com/lso2/add-to-tar-gz/HEAD/screens/main-menu.png)](https://github.com/lso2/add-to-tar-gz) |
+| Encrypted, versioned backups to a server you own, by drag and drop or on a schedule. | One-click `.tar.gz` creation and extraction from the right-click menu. |
 
 ## Browser extension
+
+[![Proton Mail inbox with a Proton Tweaks dark theme](https://raw.githubusercontent.com/lso2/proton-tweaks/HEAD/screens/01-inbox.png)](https://github.com/lso2/proton-tweaks)
 
 [Proton Tweaks](https://github.com/lso2/proton-tweaks) adds themes, a compact layout and an app rail to Proton Mail. All settings stay in your browser. [Install it from the Chrome Web Store](https://chromewebstore.google.com/detail/proton-tweaks/dpfgmnjpghkacpfconkkpapnmolmlpfn).
 
