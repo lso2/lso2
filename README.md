@@ -17,31 +17,71 @@ Everything below is free, with no ads.
 
 ## Windows UI on a Mac
 
-| [OpenTaskbar](https://github.com/lso2/OpenTaskbar) | [OpenFiles](https://github.com/lso2/OpenFiles) |
-| :--- | :--- |
-| [![OpenTaskbar with its start menu open on a Mac desktop](https://raw.githubusercontent.com/lso2/OpenTaskbar/HEAD/screens/opentaskbar-start-menu.png)](https://github.com/lso2/OpenTaskbar) | [![OpenFiles showing a Projects folder with QuickPane groups](https://raw.githubusercontent.com/lso2/OpenFiles/HEAD/screens/openfiles-quickpane.jpg)](https://github.com/lso2/OpenFiles) |
-| A Windows 10-style taskbar and start menu, built from scratch in Swift. | Windows 10-style File Explorer for macOS, with QuickPane built in. |
-
-## Virtual desktops on Windows
-
-| [MultiDesk](https://github.com/lso2/MultiDesk) | [MultiDesk settings](https://github.com/lso2/MultiDesk) |
-| :--- | :--- |
-| [![MultiDesk sidebar with app icons grouped into named desktops](https://raw.githubusercontent.com/lso2/MultiDesk/HEAD/screens/multidesk-dock.jpg)](https://github.com/lso2/MultiDesk) | [![MultiDesk settings beside a live window preview](https://raw.githubusercontent.com/lso2/MultiDesk/HEAD/screens/multidesk-settings.jpg)](https://github.com/lso2/MultiDesk) |
-| Windows grouped into named desktops, in a sidebar that docks to any screen edge. | Live window previews on hover, drag and drop between desktops, and auto-hide. |
-
-## System monitoring on Windows
-
-| [DarkTaskMgr](https://github.com/lso2/DarkTaskMgr) | [ThrottleView](https://github.com/lso2/ThrottleView) |
-| :--- | :--- |
-| [![DarkTaskMgr Processes tab in its dark theme](https://raw.githubusercontent.com/lso2/DarkTaskMgr/HEAD/screens/darktaskmgr%20screen%201.jpg)](https://github.com/lso2/DarkTaskMgr) | [![ThrottleView gauges, metric cards and 90-second graph](https://raw.githubusercontent.com/lso2/ThrottleView/HEAD/screens/throttleview-home.png)](https://github.com/lso2/ThrottleView) |
-| The dark Task Manager Windows 10 never shipped, with all 7 tabs. | A tray monitor for CPU throttling, its causes and its history. |
+<table>
+  <tr>
+    <th align="left" width="50%"><a href="https://github.com/lso2/OpenTaskbar">OpenTaskbar</a></th>
+    <th align="left" width="50%"><a href="https://github.com/lso2/OpenFiles">OpenFiles</a></th>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/lso2/OpenTaskbar"><img src="https://raw.githubusercontent.com/lso2/OpenTaskbar/HEAD/screens/opentaskbar-start-menu.png" alt="OpenTaskbar with its start menu open on a Mac desktop" width="100%"></a></td>
+    <td width="50%"><a href="https://github.com/lso2/OpenFiles"><img src="https://raw.githubusercontent.com/lso2/OpenFiles/HEAD/screens/openfiles-quickpane.jpg" alt="OpenFiles showing a Projects folder with QuickPane groups" width="100%"></a></td>
+  </tr>
+  <tr>
+    <td valign="top">A Windows 10-style taskbar and start menu, built from scratch in Swift.</td>
+    <td valign="top">Windows 10-style File Explorer for macOS, with QuickPane built in.</td>
+  </tr>
+</table>
 
 ## Backups and archives on Windows
 
-| [ResticDrop](https://github.com/lso2/ResticDrop) | [AddToTarGz](https://github.com/lso2/add-to-tar-gz) |
-| :--- | :--- |
-| [![ResticDrop browsing the folders inside a backup](https://raw.githubusercontent.com/lso2/ResticDrop/HEAD/screens/resticdrop-files.png)](https://github.com/lso2/ResticDrop) | [![AddToTarGz submenu in the File Explorer right-click menu](https://raw.githubusercontent.com/lso2/add-to-tar-gz/HEAD/screens/main-menu.png)](https://github.com/lso2/add-to-tar-gz) |
-| Encrypted, versioned backups to a server you own, by drag and drop or on a schedule. | One-click `.tar.gz` creation and extraction from the right-click menu. |
+<table>
+  <tr>
+    <th align="left" width="48%"><a href="https://github.com/lso2/ResticDrop">ResticDrop</a></th>
+    <th align="left" width="52%"><a href="https://github.com/lso2/add-to-tar-gz">AddToTarGz</a></th>
+  </tr>
+  <tr>
+    <td width="48%"><a href="https://github.com/lso2/ResticDrop"><img src="https://raw.githubusercontent.com/lso2/ResticDrop/HEAD/screens/resticdrop-files.png" alt="ResticDrop browsing the folders inside a backup" width="100%"></a></td>
+    <td width="52%"><a href="https://github.com/lso2/add-to-tar-gz"><img src="https://raw.githubusercontent.com/lso2/add-to-tar-gz/HEAD/screens/main-menu.png" alt="AddToTarGz submenu in the File Explorer right-click menu" width="100%"></a></td>
+  </tr>
+  <tr>
+    <td valign="top">Encrypted, versioned backups to a server you own, by drag and drop or on a schedule.</td>
+    <td valign="top">One-click <code>.tar.gz</code> creation and extraction from the right-click menu.</td>
+  </tr>
+</table>
+
+## Virtual desktops on Windows
+
+<table>
+  <tr>
+    <th align="left" width="46%"><a href="https://github.com/lso2/MultiDesk">MultiDesk</a></th>
+    <th align="left" width="54%"><a href="https://github.com/lso2/MultiDesk">MultiDesk settings</a></th>
+  </tr>
+  <tr>
+    <td width="46%"><a href="https://github.com/lso2/MultiDesk"><img src="https://raw.githubusercontent.com/lso2/MultiDesk/HEAD/screens/multidesk-dock.jpg" alt="MultiDesk sidebar with app icons grouped into named desktops" width="100%"></a></td>
+    <td width="54%"><a href="https://github.com/lso2/MultiDesk"><img src="https://raw.githubusercontent.com/lso2/MultiDesk/HEAD/screens/multidesk-settings.jpg" alt="MultiDesk settings beside a live window preview" width="100%"></a></td>
+  </tr>
+  <tr>
+    <td valign="top">Windows grouped into named desktops, in a sidebar that docks to any screen edge.</td>
+    <td valign="top">Live window previews on hover, drag and drop between desktops, and auto-hide.</td>
+  </tr>
+</table>
+
+## System monitoring on Windows
+
+<table>
+  <tr>
+    <th align="left" width="48%"><a href="https://github.com/lso2/DarkTaskMgr">DarkTaskMgr</a></th>
+    <th align="left" width="52%"><a href="https://github.com/lso2/ThrottleView">ThrottleView</a></th>
+  </tr>
+  <tr>
+    <td width="48%"><a href="https://github.com/lso2/DarkTaskMgr"><img src="https://raw.githubusercontent.com/lso2/DarkTaskMgr/HEAD/screens/darktaskmgr%20screen%201.jpg" alt="DarkTaskMgr Processes tab in its dark theme" width="100%"></a></td>
+    <td width="52%"><a href="https://github.com/lso2/ThrottleView"><img src="https://raw.githubusercontent.com/lso2/ThrottleView/HEAD/screens/throttleview-home.png" alt="ThrottleView gauges, metric cards and 90-second graph" width="100%"></a></td>
+  </tr>
+  <tr>
+    <td valign="top">The dark Task Manager Windows 10 never shipped, with all 7 tabs.</td>
+    <td valign="top">A tray monitor for CPU throttling, causes, and history.</td>
+  </tr>
+</table>
 
 ## Browser extension
 
