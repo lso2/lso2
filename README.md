@@ -15,6 +15,23 @@ Everything below is free, with no ads.
 
 [Download QuickPane](https://github.com/lso2/QuickPane/releases/latest) | [View the project](https://github.com/lso2/QuickPane)
 
+## Virtual desktops on Windows
+
+<table>
+  <tr>
+    <th align="left" width="46%"><a href="https://github.com/lso2/MultiDesk">MultiDesk</a></th>
+    <th align="left" width="54%"><a href="https://github.com/lso2/MultiDesk">MultiDesk settings</a></th>
+  </tr>
+  <tr>
+    <td width="46%"><a href="https://github.com/lso2/MultiDesk"><img src="https://raw.githubusercontent.com/lso2/MultiDesk/HEAD/screens/multidesk-dock.jpg" alt="MultiDesk sidebar with app icons grouped into named desktops" width="100%"></a></td>
+    <td width="54%"><a href="https://github.com/lso2/MultiDesk"><img src="https://raw.githubusercontent.com/lso2/MultiDesk/HEAD/screens/multidesk-settings.jpg" alt="MultiDesk settings beside a live window preview" width="100%"></a></td>
+  </tr>
+  <tr>
+    <td valign="top">Windows grouped into named desktops, in a sidebar that docks to any screen edge.</td>
+    <td valign="top">Live window previews on hover, drag and drop between desktops, and auto-hide.</td>
+  </tr>
+</table>
+
 ## Backups and archives on Windows
 
 <table>
@@ -32,7 +49,7 @@ Everything below is free, with no ads.
   </tr>
 </table>
 
-## Windows Taskbar & Explorer on a Mac
+## Windows Taskbar & Explorer on Mac
 
 <table>
   <tr>
@@ -46,23 +63,6 @@ Everything below is free, with no ads.
   <tr>
     <td valign="top">A Windows 10-style taskbar and start menu, built from scratch in Swift.</td>
     <td valign="top">Windows 10-style File Explorer for macOS, with QuickPane built in.</td>
-  </tr>
-</table>
-
-## Virtual desktops on Windows
-
-<table>
-  <tr>
-    <th align="left" width="46%"><a href="https://github.com/lso2/MultiDesk">MultiDesk</a></th>
-    <th align="left" width="54%"><a href="https://github.com/lso2/MultiDesk">MultiDesk settings</a></th>
-  </tr>
-  <tr>
-    <td width="46%"><a href="https://github.com/lso2/MultiDesk"><img src="https://raw.githubusercontent.com/lso2/MultiDesk/HEAD/screens/multidesk-dock.jpg" alt="MultiDesk sidebar with app icons grouped into named desktops" width="100%"></a></td>
-    <td width="54%"><a href="https://github.com/lso2/MultiDesk"><img src="https://raw.githubusercontent.com/lso2/MultiDesk/HEAD/screens/multidesk-settings.jpg" alt="MultiDesk settings beside a live window preview" width="100%"></a></td>
-  </tr>
-  <tr>
-    <td valign="top">Windows grouped into named desktops, in a sidebar that docks to any screen edge.</td>
-    <td valign="top">Live window previews on hover, drag and drop between desktops, and auto-hide.</td>
   </tr>
 </table>
 
