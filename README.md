@@ -4,9 +4,7 @@ Fast native desktop apps for Windows and Mac. My background is web development, 
 
 `Everything here is free with no ads.`
 
-⭐ **Please star your favorite repos to show your support.** ⭐  
-
-----
+## ⭐ **Please star your favorite repos to show your support.** ⭐  
 
 [![QuickPane stars](https://img.shields.io/github/stars/lso2/QuickPane?style=for-the-badge&label=QuickPane%20stars&color=1f6feb)](https://github.com/lso2/QuickPane)  [![Buy me a coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://plexpixel.com/donate)  [![Website](https://img.shields.io/badge/plexpixel.com-1f6feb?style=for-the-badge)](https://plexpixel.com)
 
