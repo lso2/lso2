@@ -2,11 +2,15 @@
 
 Fast native desktop apps for Windows and Mac. My background is web development, UI/UX design, and system admin.
 
-Everything here is free with no ads. Please star your favorite repos to show your support.
+`Everything here is free with no ads.`
 
-[![Website](https://img.shields.io/badge/plexpixel.com-1f6feb?style=for-the-badge)](https://plexpixel.com)  [![QuickPane stars](https://img.shields.io/github/stars/lso2/QuickPane?style=for-the-badge&label=QuickPane%20stars&color=1f6feb)](https://github.com/lso2/QuickPane)  [![Buy me a coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://plexpixel.com/donate)
+<svg width="16" height="16" viewBox="0 0 16 16" fill="#e3b341" style="vertical-align: -0.2em"><path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.75.75 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"/></svg> **Please star your favorite repos to show your support.** <svg width="16" height="16" viewBox="0 0 16 16" fill="#e3b341" style="vertical-align: -0.2em"><path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.75.75 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"/></svg>   
 
-## QuickPane
+----
+
+[![QuickPane stars](https://img.shields.io/github/stars/lso2/QuickPane?style=for-the-badge&label=QuickPane%20stars&color=1f6feb)](https://github.com/lso2/QuickPane)  [![Buy me a coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://plexpixel.com/donate)  [![Website](https://img.shields.io/badge/plexpixel.com-1f6feb?style=for-the-badge)](https://plexpixel.com)
+
+## [QuickPane](https://github.com/lso2/QuickPane)
 
 [![QuickPane inside a File Explorer window, with pinned folder groups and tabs](https://raw.githubusercontent.com/lso2/QuickPane/HEAD/screens/quickpane-demo-2.jpg)](https://github.com/lso2/QuickPane)
 
@@ -18,8 +22,8 @@ Everything here is free with no ads. Please star your favorite repos to show you
 
 <table>
   <tr>
-    <th align="left" width="46%"><a href="https://github.com/lso2/MultiDesk">MultiDesk</a></th>
-    <th align="left" width="54%"><a href="https://github.com/lso2/MultiDesk">MultiDesk settings</a></th>
+    <th align="left" width="46%"><font size="5"><a href="https://github.com/lso2/MultiDesk">MultiDesk</a></font></th>
+    <th align="left" width="54%"><font size="5"><a href="https://github.com/lso2/MultiDesk">MultiDesk settings</a></font></th>   
   </tr>
   <tr>
     <td width="46%"><a href="https://github.com/lso2/MultiDesk"><img src="https://raw.githubusercontent.com/lso2/MultiDesk/HEAD/screens/multidesk-dock.jpg" alt="MultiDesk sidebar with app icons grouped into named desktops" width="100%"></a></td>
@@ -35,8 +39,8 @@ Everything here is free with no ads. Please star your favorite repos to show you
 
 <table>
   <tr>
-    <th align="left" width="50%"><a href="https://github.com/lso2/OpenTaskbar">OpenTaskbar</a></th>
-    <th align="left" width="50%"><a href="https://github.com/lso2/OpenFiles">OpenFiles</a></th>
+    <th align="left" width="50%"><font size="5"><a href="https://github.com/lso2/OpenTaskbar">OpenTaskbar</a></font></th>
+    <th align="left" width="50%"><font size="5"><a href="https://github.com/lso2/OpenFiles">OpenFiles</a></font></th>   
   </tr>
   <tr>
     <td width="50%"><a href="https://github.com/lso2/OpenTaskbar"><img src="https://raw.githubusercontent.com/lso2/OpenTaskbar/HEAD/screens/opentaskbar-start-menu.png" alt="OpenTaskbar with its start menu open on a Mac desktop" width="100%"></a></td>
@@ -52,8 +56,8 @@ Everything here is free with no ads. Please star your favorite repos to show you
 
 <table>
   <tr>
-    <th align="left" width="48%"><a href="https://github.com/lso2/ResticDrop">ResticDrop</a></th>
-    <th align="left" width="52%"><a href="https://github.com/lso2/add-to-tar-gz">AddToTarGz</a></th>
+    <th align="left" width="48%"><font size="5"><a href="https://github.com/lso2/ResticDrop">ResticDrop</a></font></th>
+    <th align="left" width="52%"><font size="5"><a href="https://github.com/lso2/add-to-tar-gz">AddToTarGz</a></font></th>   
   </tr>
   <tr>
     <td width="48%"><a href="https://github.com/lso2/ResticDrop"><img src="https://raw.githubusercontent.com/lso2/ResticDrop/HEAD/screens/resticdrop-files.png" alt="ResticDrop browsing the folders inside a backup" width="100%"></a></td>
@@ -69,8 +73,8 @@ Everything here is free with no ads. Please star your favorite repos to show you
 
 <table>
   <tr>
-    <th align="left" width="48%"><a href="https://github.com/lso2/DarkTaskMgr">DarkTaskMgr</a></th>
-    <th align="left" width="52%"><a href="https://github.com/lso2/ThrottleView">ThrottleView</a></th>
+    <th align="left" width="48%"><font size="5"><a href="https://github.com/lso2/DarkTaskMgr">DarkTaskMgr</a></font></th>
+    <th align="left" width="52%"><font size="5"><a href="https://github.com/lso2/ThrottleView">ThrottleView</a></font></th>   
   </tr>
   <tr>
     <td width="48%"><a href="https://github.com/lso2/DarkTaskMgr"><img src="https://raw.githubusercontent.com/lso2/DarkTaskMgr/HEAD/screens/darktaskmgr%20screen%201.jpg" alt="DarkTaskMgr Processes tab in its dark theme" width="100%"></a></td>
@@ -82,7 +86,7 @@ Everything here is free with no ads. Please star your favorite repos to show you
   </tr>
 </table>
 
-## Browser extension
+## Protom Mail Chrome extension & Firefox plugin
 
 [![Proton Mail inbox with a Proton Tweaks dark theme](https://raw.githubusercontent.com/lso2/proton-tweaks/HEAD/screens/01-inbox.png)](https://github.com/lso2/proton-tweaks)
 
