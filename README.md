@@ -1,6 +1,6 @@
 # PlexPixel
 
-I design and build fast native desktop apps for Windows and Mac. My background is UI/UX design, development and system administration, and I make the tools I want on my own computers.
+Fast native desktop apps for Windows and Mac. My background is web development, UI/UX design, and system admin.
 
 Everything below is free, with no ads.
 
