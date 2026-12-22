@@ -20,7 +20,7 @@ Fast native desktop apps for Windows and Mac. My background is web development, 
 
 <table>
   <tr>
-    <th align="left" width="46%"><font size="5"><a href="https://github.com/lso2/MultiDesk">MultiDesk</a></font></th>
+    <th align="left" width="46%"><font size="5"><a href="https://github.com/lso2/MultiDesk">MultiDesk <span style="color:#1f6feb"><img src="https://img.shields.io/github/stars/lso2/MultiDesk?label=&color=1f6feb&style=flat-square" alt="Stars"></font></th>
     <th align="left" width="54%"><font size="5"><a href="https://github.com/lso2/MultiDesk">MultiDesk settings</a></font></th>   
   </tr>
   <tr>
@@ -37,8 +37,8 @@ Fast native desktop apps for Windows and Mac. My background is web development, 
 
 <table>
   <tr>
-    <th align="left" width="50%"><font size="5"><a href="https://github.com/lso2/OpenTaskbar">OpenTaskbar</a></font></th>
-    <th align="left" width="50%"><font size="5"><a href="https://github.com/lso2/OpenFiles">OpenFiles</a></font></th>   
+    <th align="left" width="50%"><font size="5"><a href="https://github.com/lso2/OpenTaskbar">OpenTaskbar <img src="https://img.shields.io/github/stars/lso2/OpenTaskbar?label=&color=1f6feb&style=flat-square" alt="Stars"></a></font></th>
+    <th align="left" width="50%"><font size="5"><a href="https://github.com/lso2/OpenFiles">OpenFiles <img src="https://img.shields.io/github/stars/lso2/OpenFiles?label=&color=1f6feb&style=flat-square" alt="Stars"></a></font></th>   
   </tr>
   <tr>
     <td width="50%"><a href="https://github.com/lso2/OpenTaskbar"><img src="https://raw.githubusercontent.com/lso2/OpenTaskbar/HEAD/screens/opentaskbar-start-menu.png" alt="OpenTaskbar with its start menu open on a Mac desktop" width="100%"></a></td>
@@ -54,8 +54,8 @@ Fast native desktop apps for Windows and Mac. My background is web development, 
 
 <table>
   <tr>
-    <th align="left" width="48%"><font size="5"><a href="https://github.com/lso2/ResticDrop">ResticDrop</a></font></th>
-    <th align="left" width="52%"><font size="5"><a href="https://github.com/lso2/add-to-tar-gz">AddToTarGz</a></font></th>   
+    <th align="left" width="48%"><font size="5"><a href="https://github.com/lso2/ResticDrop">ResticDrop <img src="https://img.shields.io/github/stars/lso2/ResticDrop?label=&color=1f6feb&style=flat-square" alt="Stars"></a></font></th>
+    <th align="left" width="52%"><font size="5"><a href="https://github.com/lso2/add-to-tar-gz">AddToTarGz <img src="https://img.shields.io/github/stars/lso2/add-to-tar-gz?label=&color=1f6feb&style=flat-square" alt="Stars"></a></font></th>   
   </tr>
   <tr>
     <td width="48%"><a href="https://github.com/lso2/ResticDrop"><img src="https://raw.githubusercontent.com/lso2/ResticDrop/HEAD/screens/resticdrop-files.png" alt="ResticDrop browsing the folders inside a backup" width="100%"></a></td>
@@ -71,8 +71,8 @@ Fast native desktop apps for Windows and Mac. My background is web development, 
 
 <table>
   <tr>
-    <th align="left" width="48%"><font size="5"><a href="https://github.com/lso2/DarkTaskMgr">DarkTaskMgr</a></font></th>
-    <th align="left" width="52%"><font size="5"><a href="https://github.com/lso2/ThrottleView">ThrottleView</a></font></th>   
+    <th align="left" width="48%"><font size="5"><a href="https://github.com/lso2/DarkTaskMgr">DarkTaskMgr <img src="https://img.shields.io/github/stars/lso2/DarkTaskMgr?label=&color=1f6feb&style=flat-square" alt="Stars"></a></font></th>
+    <th align="left" width="52%"><font size="5"><a href="https://github.com/lso2/ThrottleView">ThrottleView <img src="https://img.shields.io/github/stars/lso2/ThrottleView?label=&color=1f6feb&style=flat-square" alt="Stars"></a></font></th>   
   </tr>
   <tr>
     <td width="48%"><a href="https://github.com/lso2/DarkTaskMgr"><img src="https://raw.githubusercontent.com/lso2/DarkTaskMgr/HEAD/screens/darktaskmgr%20screen%201.jpg" alt="DarkTaskMgr Processes tab in its dark theme" width="100%"></a></td>
@@ -84,7 +84,7 @@ Fast native desktop apps for Windows and Mac. My background is web development, 
   </tr>
 </table>
 
-## Protom Mail Chrome extension & Firefox plugin
+## [Proton Mail Chrome Extension & Firefox Plugin](https://github.com/lso2/proton-tweaks) <img src="https://img.shields.io/github/stars/lso2/proton-tweaks?label=&color=1f6feb&style=flat-square" alt="Stars">
 
 [![Proton Mail inbox with a Proton Tweaks dark theme](https://raw.githubusercontent.com/lso2/proton-tweaks/HEAD/screens/01-inbox.png)](https://github.com/lso2/proton-tweaks)
 
